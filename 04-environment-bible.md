@@ -173,6 +173,41 @@ Negative: people, characters, readable text, letters, numbers, real brand names,
 watermark, low detail, dark, messy clutter, warm cozy home look, dramatic shadows.
 ```
 
+### SHOPPING — Sunny boutique street   (Scene 15 — transformation / "after")   🖼️ 16:9   [✅ LOCKED — Image 1]
+> LOCKED PLATE (Image 1 of 3): bright saturated sunny street, clear blue sky, cream + terracotta +
+> sage-green storefronts, honey-wood trim, cream awnings, string lights, potted plants/trees, a
+> flower stall + café tables on the right, and a WIDE straight center sidewalk running toward
+> camera (staged for Maya's confident hero walk toward the lens in Scene 15). Runners-up: Img2
+> (Mediterranean stone, hazier sky) kept as a backup second angle; Img3 (softest/rustic) rejected
+> for being too hazy vs the "full saturated after" brief. Attach this plate + Maya ref to Scene 15
+> outdoor keyframes.
+> THE FIRST "AFTER" LOCATION. Scene 15 Week-1 beat: Maya out in the world, dressed with
+> confidence, walking and shopping. This is where the grade finally goes FULL warm + saturated
+> — the visual payoff of the transformation arc (opposite of the muted Act 1 "before"). Outside
+> the home, so it does NOT copy house materials, but it keeps the film's warm, soft, cozy
+> lighting language + a nod to our palette (cream / terracotta / sage / honey wood in awnings,
+> signage shapes, planters) so it still belongs to the same film. Bright open sky, golden
+> daylight, room on the sidewalk for her to walk toward camera.
+> 📎 To generate this plate: attach NOTHING (this IS the source). Scene 15 keyframes off it
+> later: attach this plate + Maya ref.
+> ⚠️ Zero legible text on any storefront, awning, or sign — abstract shapes only.
+```
+Polished Disney/Pixar-style 3D animated feature film environment, major-studio western CG
+animation look, cinematic 3D render, ray-traced global illumination, bright warm golden
+daylight, fully saturated vibrant warm color palette (cream, terracotta, sage-green, honey
+wood accents), soft cheerful bounce light, high detail, deep focus full clarity, wide
+establishing shot, no people, 16:9.
+A charming sunny outdoor boutique shopping street: a clean paved sidewalk lined with cozy
+small storefronts with warm awnings in cream, terracotta and soft sage tones, big friendly
+display windows (no readable text, no real brands, no logos), leafy potted plants and small
+trees along the walk, string lights overhead, a couple of café tables and a flower stall,
+soft blue sky with gentle sunlight and warm long shadows. Inviting, upscale-but-cozy,
+uplifting. Clear open walking space down the middle of the sidewalk toward camera.
+Negative: people, characters, readable text, letters, numbers, store names, real brand names,
+logos, signage words, watermark, low detail, gloomy overcast, cold grey city, muted
+desaturated grade, crowded busy crowds, messy clutter, dull flat matte look.
+```
+
 ---
 
 ## 🧪 SCIENCE-VIZ LOOK   (Scenes 6, 11, 13)   🖼️ 16:9   [✅ LOCKED — Image 1]
